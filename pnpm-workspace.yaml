@@ -36,7 +36,7 @@ overrides:
   # Pulled in by prisma 7.10.0 and better-auth; never loaded here (Postgres
   # via @prisma/adapter-pg). 3.24.4 fixes GHSA-3f6p-5ww8-9rcr and
   # GHSA-rgwj-5xj2-c3m3, and is what prisma 7.10.1 ships.
-  mysql2: 3.24.4
+  mysql2: 3.25.0
   # Dependency update, 2026-11-02 (each fix at least 2 weeks old).
   # shadcn CLI (dev only).
   "undici@^7": 7.30.1
