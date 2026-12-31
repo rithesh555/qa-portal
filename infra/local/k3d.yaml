@@ -10,7 +10,7 @@ metadata:
 servers: 1
 agents: 0
 # Kubernetes 1.36: the newest minor Argo CD 3.5 is tested on.
-image: rancher/k3s:v1.36.5-k3s1@sha256:057cfd5a9d51b89f1f0ee139c28d5d5fdd5aa7ddeac2742a0ba90c6dbc0329bb
+image: rancher/k3s:v1.36.8-k3s1@sha256:be6b5f16c4979560eb7a6450470bff646e84e7c1f00d6cfc473c6c0894b2a834
 kubeAPI:
   # Only this machine can reach the API server (k3d's default is 0.0.0.0).
   hostIP: "127.0.0.1"
